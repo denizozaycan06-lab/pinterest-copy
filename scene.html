@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scene</title>
+</head>
+<body>
+    
+    <div class="banner">
+        <div class="bannercontent">
+            <div class="bannercenter">
+                <h1>Scene</h1>
+            </div>
+        </div>
+    </div>
+    
+
+     <button class="Nightmode" onclick="document.body.classList.toggle('dark-mode')"> 
+        <svg class="moonicon" viewBox="0 0 24 24" fill="currentColor"> 
+            <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A7.503 7.503 0 003 11.25C3 16.635 7.365 21 12.75 21a9.721 9.721 0 009.002-5.998z"/>
+        </svg>
+    </button>
+  
+    <a href="Assighnment1Index.html" class="backbutton">
+        &larr;
+    </a>
+
+
+    <div class="allphotos">
+<div class="photo">
+    <img src="https://i.pinimg.com/736x/53/7a/9a/537a9a53cc3702cb25de56fe61006829.jpg">
+</div>
+<div class="photo">
+    <img src="https://i.pinimg.com/736x/b7/78/47/b77847e8d9026196bf3060699fff950d.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/34/25/de/3425def41afa33da350b4e946d4b215f.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/18/3e/d1/183ed1243177267fecf3dfcf6e507902.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/39/f4/d1/39f4d11768b2da692ace613d88294298.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/c0/0b/2c/c00b2cd8ee418128f0e51d067f451203.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/49/98/e7/4998e72fb84e630fcc44b9238e0877b0.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/be/cd/2d/becd2d491187dd74e016cb067ca44e68.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/08/3b/e5/083be5f21715c983f86ecbdb411a78cc.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/dc/64/10/dc6410e13d6188d4356c623cab3fa269.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/42/38/b9/4238b91971982252048381742ed20e21.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/17/d1/6a/17d16afb2037fc77982a9bf44c28f2cc.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/ed/74/31/ed74318119f4db9e740ec45763050cf4.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/f9/99/d4/f999d4551ff3f71c1c9ba58cacb12158.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/c3/97/27/c397273bedabc707dc56218e31c8a814.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/2f/74/e8/2f74e8572c41de556a706f3d933bec33.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/27/a5/c0/27a5c0726cce9ef76c963459605279be.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/ea/df/94/eadf9459a0ee18cdd20bbb2e08dd3266.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/02/09/fc/0209fcd5ecffa6f090f065277f65bd9f.jpg">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div>
+
+
+
+        
+    </div>
+
+
+
+
+    <style>
+body{
+            padding-top: 110px;
+            margin: 0;
+            background-color: rgb(235, 235, 235);
+            color: black;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body.dark-mode{
+            background-color: #171717;
+            color: white;
+        }
+
+        .banner{
+            width: 100%;
+            height: 110px;
+            background-color: #b9b9b9;
+            color: white;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 10;
+            border-bottom: 5px solid rgba(0, 0, 0, 0.2); 
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+        }
+
+        body.dark-mode .banner{
+            background-color: #141719;
+            color: inherit;
+            border-bottom: 5px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .bannercenter{
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+      button.Nightmode{
+            position: fixed;
+              width: 30px;
+            height: 30px;
+            padding: 0px;
+           
+            top: 15px;
+            right: 15px;
+            padding: 0px;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 0px;
+            color: inherit;
+            z-index: 20;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            border-radius: 100%;
+            transition: box-shadow 0.3s ease-in-out;
+        }
+        body.dark-mode button.Nightmode {
+            
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+        }
+
+        svg.moonicon{
+            width: 30px;
+            height: 30px;
+            display: block;
+            fill: currentColor;
+        }
+        
+        .backbutton{
+            position: fixed;
+            top: 15px;
+            left: 15px;
+            padding: 8px 12px;
+            background-color: transparent;
+            border:none;
+            text-decoration: none;
+            color: inherit;
+            font-size: 24px;
+            line-height: 1;
+            z-index: 20;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+              body.dark-mode .back-button {
+            background-color: transparent
+            color inherit;
+        }
+
+        .back-button:hover {
+            color: #d8d8d8;
+            transform: scale(1.05);
+        }
+
+ button.Nightmode:hover{
+            transform: scale(1.05);
+        }
+
+        /* pinterest shitt */
+        .allphotos{
+           column-count: 3;
+           column-gap: 20px;
+              padding: 20px;
+              max-width: 1200px;
+                margin: 0 auto;
+                display: block;
+        }
+        .photo{
+            break-inside: avoid;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .photo:hover img{
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            transform: scale(1.05);
+        }
+        .photo img{
+            width: 100%;
+            display: block;
+            height: auto;
+            transition: transform 0.5s ease-in-out;
+        }
+    </style>
+</body>
+</html>

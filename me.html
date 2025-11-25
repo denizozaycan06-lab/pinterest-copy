@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me</title>
+</head>
+<body>
+    
+    <div class="banner">
+        <div class="bannercontent">
+            <div class="bannercenter">
+                <h1>Self-portrates</h1>
+            </div>
+        </div>
+    </div>
+    
+
+    <button class="Nightmode" onclick="document.body.classList.toggle('dark-mode')"> 
+        <svg class="moonicon" viewBox="0 0 24 24" fill="currentColor"> 
+            <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A7.503 7.503 0 003 11.25C3 16.635 7.365 21 12.75 21a9.721 9.721 0 009.002-5.998z"/>
+        </svg>
+    </button>
+  
+    <a href="Assighnment1Index.html" class="backbutton">
+        &larr;
+    </a>
+
+
+    <div class="allphotos">
+<div class="photo">
+    <img src="">
+</div>
+<div class="photo">
+    <img src="https://i.pinimg.com/736x/53/88/7c/53887c7e487be3411617964c06ba45c3.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/95/44/56/9544568a6f688111b44c09f48a9b6bf5.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/9d/85/a7/9d85a732ed13a1268d533ae5ca02191e.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/9a/22/57/9a2257f9e4d44a0afcf14ae33c588ab0.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/96/30/39/9630393f15ceb366813e0fd36f34204c.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/53/de/09/53de09ea2fef83c4963aeeeeffb63eb6.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/fb/c7/c1/fbc7c1496d8ec9167b34e5d5fecf6ab9.jpg">
+</div><div class="photo">
+    <img src="https://i.pinimg.com/736x/6f/5d/6a/6f5d6af334b88465ee46f235a11a461f.jpg">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div><div class="photo">
+    <img src="">
+</div>
+
+
+
+        
+    </div>
+
+
+
+
+    <style>
+body{
+            padding-top: 110px;
+            margin: 0;
+            background-color: rgb(235, 235, 235);
+            color: black;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body.dark-mode{
+            background-color: #171717;
+            color: white;
+        }
+
+        .banner{
+            width: 100%;
+            height: 110px;
+            background-color: #b9b9b9;
+            color: white;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 10;
+            border-bottom: 5px solid rgba(0, 0, 0, 0.2); 
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+        }
+
+        body.dark-mode .banner{
+            background-color: #141719;
+            color: inherit;
+            border-bottom: 5px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .bannercenter{
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+         button.Nightmode{
+            position: fixed;
+            width: 30px;
+            height: 30px;
+            padding: 0px;
+            top: 15px;
+            right: 15px;
+            padding: 0px;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 0px;
+            color: inherit;
+            z-index: 20;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            border-radius: 50%;
+            transition: box-shadow 0.3s ease-in-out;
+        }
+        body.dark-mode button.Nightmode {
+            
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+        }
+
+        svg.moonicon{
+            width: 30px;
+            height: 30px;
+            display: block;
+            fill: currentColor;
+        }
+        
+        .backbutton{
+            position: fixed;
+            top: 15px;
+            left: 15px;
+            padding: 8px 12px;
+            background-color: transparent;
+            border:none;
+            text-decoration: none;
+            color: inherit;
+            font-size: 24px;
+            line-height: 1;
+            z-index: 20;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+              body.dark-mode .back-button {
+            background-color: transparent
+            color inherit;
+        }
+
+        .back-button:hover {
+            color: #d8d8d8;
+            transform: scale(1.05);
+        }
+
+         button.Nightmode:hover{
+            transform: scale(1.05);
+        }
+
+
+        /* pinterest shitt */
+        .allphotos{
+           column-count: 3;
+           column-gap: 20px;
+              padding: 20px;
+              max-width: 1200px;
+                margin: 0 auto;
+                display: block;
+        }
+        .photo{
+            break-inside: avoid;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .photo:hover img{
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            transform: scale(1.05);
+        }
+        .photo img{
+            width: 100%;
+            display: block;
+            height: auto;
+            transition: transform 0.5s ease-in-out;
+        }
+    </style>
+</body>
+</html>
